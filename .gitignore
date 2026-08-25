@@ -1,0 +1,53 @@
+# Virtual Environment
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.log
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Django
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.db
+
+# Media files (uploaded images)
+media/
+uploads/
+
+# Large Model Files (optional)
+# *.h5
+# *.hdf5
+# *.pkl
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Miscellaneous
+*.log
+*.tmp
+*.bak
+.DS_Store
